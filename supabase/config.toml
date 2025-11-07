@@ -1,0 +1,4 @@
+project_id = "ybgxasuaituojcrhnohc"
+
+[functions.seed-doctors]
+verify_jwt = false
